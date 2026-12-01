@@ -135,6 +135,7 @@ Useful, official, but not open. Listed so you know they exist; prefer the open o
 - [Mermaid Chart MCP](https://mcp.mermaidchart.com/mcp) - Hosted Mermaid Chart server for diagram validation and rendering (GitHub repo Mermaid-Chart/mermaid-mcp returned 404).
 - [Icons8 MCP](https://mcp.icons8.com/mcp/) - Hosted search and fetch of Icons8 icons and Ouch illustrations.
 - [LottieFiles Creator](https://creator.mcp.lottiefiles.com/mcp) - Hosted motion engine that builds Lottie layers and keyframes; only a plugin repo is public.
+- [Kite MCP (official, remote)](https://kite.new/api/mcp) - Kite's hosted server: agents draw editable frames, text and components in a shared design file; free plan, no source published.
 
 ## More lists from Levni-Dev
 
