@@ -6,7 +6,7 @@
 
 **Open-source MCP servers that let AI agents like Claude, Codex and Cursor do design work: editors, 3D, diagrams, icons, type, colour and assets.**
 
-[Suggest a project](../../issues/new?template=suggest.yml) · [How we curate](CONTRIBUTING.md) · [More lists](#more-lists-from-levni-dev) · [levni.dev](https://levni.dev)
+[Suggest a project](https://github.com/Levni-Dev/awesome-design-mcp/issues/new?template=suggest.yml) · [How we curate](CONTRIBUTING.md) · [More lists](#more-lists-from-levni-dev) · [Read it on the web](https://levni.dev/lists/design-mcp/)
 
 </div>
 
@@ -58,6 +58,9 @@ Claude Desktop, Cursor and others take the same command in a JSON config. Every 
 - [Affinity MCP Server](https://github.com/sekharmalla/affinity-mcp-server) 📇 - Drives Affinity Designer, Photo and Publisher on macOS so the agent can create and edit documents. `MIT`
 - [Photoshop MCP](https://github.com/alisaitteke/photoshop-mcp) 📇 - 118 tools to control Adobe Photoshop: layers, selections, text, filters and export. `MIT`
 - [Adobe MCP (InDesign, Illustrator, Photoshop)](https://github.com/zachshallbetter/adobe-mcp) - Local servers that script InDesign, Illustrator and Photoshop documents from the agent. `MIT`
+- [Claude Talk to Figma](https://github.com/arinspunk/claude-talk-to-figma-mcp) 📇 - Reads, analyses and edits an open Figma file through a plugin, for Claude, Cursor and other clients. `MIT`
+- [Figma UI MCP](https://github.com/TranHoaiHung/figma-ui-mcp) 📇 - Draws UI straight onto the Figma canvas and reads existing designs back as structured data, no API key. `MIT`
+- [Doop](https://github.com/doop-design/doop) 📇 - Shared canvas where people and agents edit real HTML frames together, with the MCP server built in. `AGPL-3.0`
 
 ## Editors, illustration and pixel art
 
@@ -91,6 +94,9 @@ Claude Desktop, Cursor and others take the same command in a JSON config. Every 
 - [AntV MCP Server Chart](https://github.com/antvis/mcp-server-chart) 📇 - 25+ chart types (bar, line, pie, maps, mind maps, flow) rendered as images from agent data. `MIT`
 - [Excalidraw MCP (Scofieldfree)](https://github.com/Scofieldfree/excalidraw-mcp) 📇 - Create and edit Excalidraw sketches and diagrams from the agent. `MIT`
 - [Excalidraw Icons MCP](https://github.com/iagogfe/excalidraw-icons-mcp) 📇 - Excalidraw server that searches and inserts real AWS, Azure and GCP vendor icons into diagrams. `MIT`
+- [Excalidraw MCP (yctimlin)](https://github.com/yctimlin/mcp_excalidraw) 📇 - Live Excalidraw canvas the agent can draw on, look at, refine and export. `MIT`
+- [Excalidraw Architect MCP](https://github.com/BV-Venky/excalidraw-architect-mcp) 🐍 - Lays out architecture, sequence and flow diagrams as hand-drawn Excalidraw files, offline. `MIT`
+- [Markmap MCP Server](https://github.com/jinzcdev/markmap-mcp-server) 📇 - Turns Markdown into interactive mind maps, with PNG, JPG and SVG export. `MIT`
 
 ## Icons, fonts, colour and brand assets
 
@@ -101,6 +107,7 @@ Claude Desktop, Cursor and others take the same command in a JSON config. Every 
 - [Iconify MCP Server](https://github.com/imjac0b/iconify-mcp-server) 📇 - Searches Iconify's 200k+ icon sets and returns SVG or usage snippets. `GPL-3.0`
 - [Pocket Design MCP](https://github.com/jasonmello/pocket-design-mcp) 📇 - Free toolbox: icons from 280 sets, fonts, images, tokens, easings and contrast checks. `Apache-2.0`
 - [Punchcutter](https://github.com/byrishi/punchcutter) 🐍 - Builds fonts from a description or a handwriting sheet photo; MCP tools create and export the font. `MIT`
+- [Better Icons](https://github.com/better-auth/better-icons) 📇 - Searches 200,000+ icons from 150+ open collections and returns the SVG, as a server or a CLI. `MIT`
 
 ## UI components and design systems
 
@@ -123,7 +130,7 @@ Claude Desktop, Cursor and others take the same command in a JSON config. Every 
 - [ppt-mcp](https://github.com/ykuwai/ppt-mcp) 🐍 - Real-time control of PowerPoint: slides, shapes, text, layouts and formatting. `MIT`
 - [mcp-server-powerpoint](https://github.com/sbroenne/mcp-server-powerpoint) #️⃣ - Automates desktop Microsoft PowerPoint from an agent: slides, shapes, tables, export. `MIT`
 - [DaVinci Resolve MCP](https://github.com/samuelgursky/davinci-resolve-mcp) 🐍 - Controls DaVinci Resolve Studio: media pool, timelines, edits, colour and render queue. `MIT`
-- [After Effects MCP](https://github.com/Dakkshin/after-effects-mcp) 📇 - Remote control of Adobe After Effects: compositions, layers, keyframes and effects. `MIT`
+- [After Effects MCP](https://github.com/DaxPerera/after-effects-mcp) 📇 - Remote control of Adobe After Effects: compositions, layers, keyframes and effects. `MIT`
 - [OpenChatCut](https://github.com/0xsline/OpenChatCut) 📇 - Local video editor with a multitrack timeline that external MCP agents can edit and export. `AGPL-3.0`
 
 ## Hosted, not open source
@@ -153,7 +160,7 @@ The banner above was drawn by [Levni](https://levni.dev), an open-source design 
 
 ## Contributing
 
-Found something open that belongs here, or made it yourself? [Suggest it](../../issues/new?template=suggest.yml) in one minute, or read [how we curate](CONTRIBUTING.md). Every accepted suggestion is credited.
+Found something open that belongs here, or made it yourself? [Suggest it](https://github.com/Levni-Dev/awesome-design-mcp/issues/new?template=suggest.yml) in one minute, or read [how we curate](CONTRIBUTING.md). Every accepted suggestion is credited.
 
 ---
 
